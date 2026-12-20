@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-10",
-  "generated_at": "2026-11-28T16:40:12Z",
+  "as_of": "2026-11",
+  "generated_at": "2026-12-20T14:05:03Z",
   "summary": {
     "new_home_price_index": {
       "n_cities": 69,
       "top_n": 30,
-      "top_n_avg_drop_pct": -21.3897,
-      "all_avg_drop_pct": -16.1051,
+      "top_n_avg_drop_pct": -21.5626,
+      "all_avg_drop_pct": -16.2405,
       "biggest_drop": {
         "city": "Luzhou",
-        "drop_pct": -28.132,
+        "drop_pct": -28.4914,
         "peak_date": "2019-05"
       },
       "smallest_drop": {
         "city": "Hangzhou",
-        "drop_pct": 0.0,
+        "drop_pct": -0.1,
         "peak_date": "2026-10"
       },
       "excluded": [
@@ -24,16 +24,16 @@
     "existing_home_price_index": {
       "n_cities": 70,
       "top_n": 30,
-      "top_n_avg_drop_pct": -30.1881,
-      "all_avg_drop_pct": -25.5317,
+      "top_n_avg_drop_pct": -30.4129,
+      "all_avg_drop_pct": -25.7435,
       "biggest_drop": {
         "city": "Mudanjiang",
-        "drop_pct": -44.6994,
+        "drop_pct": -44.6441,
         "peak_date": "2011-04"
       },
       "smallest_drop": {
         "city": "Shanghai",
-        "drop_pct": -11.0461,
+        "drop_pct": -10.7792,
         "peak_date": "2023-03"
       },
       "excluded": []
@@ -81,24 +81,24 @@
     "new_home_price_index": {
       "Sanya": {
         "peak": 153.4151,
-        "current": 143.8724,
-        "drop_pct": -6.2202,
+        "current": 143.4408,
+        "drop_pct": -6.5015,
         "peak_date": "2023-10",
         "baseline": 100.0,
         "peak_growth_pct": 53.4151
       },
       "Shanghai": {
-        "peak": 255.2971,
-        "current": 255.2971,
+        "peak": 256.3183,
+        "current": 256.3183,
         "drop_pct": 0.0,
-        "peak_date": "2026-10",
+        "peak_date": "2026-11",
         "baseline": 100.0,
-        "peak_growth_pct": 155.2971
+        "peak_growth_pct": 156.3183
       },
       "Dandong": {
         "peak": 140.5832,
-        "current": 115.7302,
-        "drop_pct": -17.6785,
+        "current": 115.6145,
+        "drop_pct": -17.7609,
         "peak_date": "2021-10",
         "baseline": 100.0,
         "peak_growth_pct": 40.5832
@@ -121,32 +121,32 @@
       },
       "Lanzhou": {
         "peak": 145.9636,
-        "current": 115.8587,
-        "drop_pct": -20.625,
+        "current": 115.627,
+        "drop_pct": -20.7837,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 45.9636
       },
       "Baotou": {
         "peak": 128.9904,
-        "current": 97.9909,
-        "drop_pct": -24.0324,
+        "current": 97.6969,
+        "drop_pct": -24.2603,
         "peak_date": "2021-08",
         "baseline": 100.0,
         "peak_growth_pct": 28.9904
       },
       "Beijing": {
         "peak": 212.0023,
-        "current": 191.774,
-        "drop_pct": -9.5415,
+        "current": 191.3905,
+        "drop_pct": -9.7224,
         "peak_date": "2023-09",
         "baseline": 100.0,
         "peak_growth_pct": 112.0023
       },
       "Beihai": {
         "peak": 149.2687,
-        "current": 108.868,
-        "drop_pct": -27.0658,
+        "current": 108.4325,
+        "drop_pct": -27.3575,
         "peak_date": "2020-02",
         "baseline": 100.0,
         "peak_growth_pct": 49.2687
@@ -161,88 +161,88 @@
       },
       "Nanchong": {
         "peak": 134.5515,
-        "current": 113.1993,
-        "drop_pct": -15.8692,
+        "current": 113.3125,
+        "drop_pct": -15.785,
         "peak_date": "2020-05",
         "baseline": 100.0,
         "peak_growth_pct": 34.5515
       },
       "Nanning": {
         "peak": 176.3185,
-        "current": 149.6585,
-        "drop_pct": -15.1204,
+        "current": 149.8082,
+        "drop_pct": -15.0355,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 76.3185
       },
       "Nanchang": {
         "peak": 159.9021,
-        "current": 134.831,
-        "drop_pct": -15.679,
+        "current": 134.2916,
+        "drop_pct": -16.0163,
         "peak_date": "2023-06",
         "baseline": 100.0,
         "peak_growth_pct": 59.9021
       },
       "Xiamen": {
         "peak": 216.9313,
-        "current": 178.3174,
-        "drop_pct": -17.8,
+        "current": 177.9608,
+        "drop_pct": -17.9644,
         "peak_date": "2021-10",
         "baseline": 100.0,
         "peak_growth_pct": 116.9313
       },
       "Hefei": {
         "peak": 194.8165,
-        "current": 183.7919,
-        "drop_pct": -5.659,
+        "current": 184.1594,
+        "drop_pct": -5.4703,
         "peak_date": "2023-05",
         "baseline": 100.0,
         "peak_growth_pct": 94.8165
       },
       "Jilin": {
         "peak": 150.8818,
-        "current": 131.0794,
-        "drop_pct": -13.1244,
+        "current": 130.9484,
+        "drop_pct": -13.2113,
         "peak_date": "2021-08",
         "baseline": 100.0,
         "peak_growth_pct": 50.8818
       },
       "Hohhot": {
         "peak": 164.5724,
-        "current": 137.3777,
-        "drop_pct": -16.5245,
+        "current": 137.2403,
+        "drop_pct": -16.6079,
         "peak_date": "2021-08",
         "baseline": 100.0,
         "peak_growth_pct": 64.5724
       },
       "Harbin": {
         "peak": 153.7177,
-        "current": 121.6637,
-        "drop_pct": -20.8525,
+        "current": 121.5421,
+        "drop_pct": -20.9316,
         "peak_date": "2020-08",
         "baseline": 100.0,
         "peak_growth_pct": 53.7177
       },
       "Tangshan": {
         "peak": 150.6428,
-        "current": 117.5665,
-        "drop_pct": -21.9567,
+        "current": 117.0963,
+        "drop_pct": -22.2689,
         "peak_date": "2021-06",
         "baseline": 100.0,
         "peak_growth_pct": 50.6428
       },
       "Dali": {
         "peak": 152.7478,
-        "current": 119.4446,
-        "drop_pct": -21.8027,
+        "current": 118.9669,
+        "drop_pct": -22.1155,
         "peak_date": "2020-09",
         "baseline": 100.0,
         "peak_growth_pct": 52.7478
       },
       "Dalian": {
         "peak": 159.4811,
-        "current": 136.7766,
-        "drop_pct": -14.2364,
+        "current": 137.3237,
+        "drop_pct": -13.8934,
         "peak_date": "2021-09",
         "baseline": 100.0,
         "peak_growth_pct": 59.4811
@@ -257,16 +257,16 @@
       },
       "Taiyuan": {
         "peak": 144.8691,
-        "current": 132.2099,
-        "drop_pct": -8.7383,
+        "current": 131.9455,
+        "drop_pct": -8.9209,
         "peak_date": "2020-06",
         "baseline": 100.0,
         "peak_growth_pct": 44.8691
       },
       "Ningbo": {
         "peak": 147.3316,
-        "current": 132.5494,
-        "drop_pct": -10.0333,
+        "current": 132.2843,
+        "drop_pct": -10.2133,
         "peak_date": "2023-06",
         "baseline": 100.0,
         "peak_growth_pct": 47.3316
@@ -281,48 +281,48 @@
       },
       "Yichang": {
         "peak": 146.1124,
-        "current": 127.7138,
-        "drop_pct": -12.5921,
+        "current": 127.2029,
+        "drop_pct": -12.9418,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 46.1124
       },
       "Yueyang": {
         "peak": 126.529,
-        "current": 94.4701,
-        "drop_pct": -25.3372,
+        "current": 94.1867,
+        "drop_pct": -25.5612,
         "peak_date": "2018-11",
         "baseline": 100.0,
         "peak_growth_pct": 26.529
       },
       "Changde": {
         "peak": 133.1773,
-        "current": 99.148,
-        "drop_pct": -25.5519,
+        "current": 98.8505,
+        "drop_pct": -25.7752,
         "peak_date": "2019-10",
         "baseline": 100.0,
         "peak_growth_pct": 33.1773
       },
       "Pingdingshan": {
         "peak": 145.3338,
-        "current": 129.2493,
-        "drop_pct": -11.0673,
+        "current": 128.8615,
+        "drop_pct": -11.3341,
         "peak_date": "2021-10",
         "baseline": 100.0,
         "peak_growth_pct": 45.3338
       },
       "Guangzhou": {
         "peak": 221.2829,
-        "current": 183.5764,
-        "drop_pct": -17.0399,
+        "current": 183.76,
+        "drop_pct": -16.957,
         "peak_date": "2022-07",
         "baseline": 100.0,
         "peak_growth_pct": 121.2829
       },
       "Xuzhou": {
         "peak": 196.0386,
-        "current": 164.2691,
-        "drop_pct": -16.2058,
+        "current": 164.7619,
+        "drop_pct": -15.9544,
         "peak_date": "2023-07",
         "baseline": 100.0,
         "peak_growth_pct": 96.0386
@@ -337,152 +337,152 @@
       },
       "Chengdu": {
         "peak": 174.919,
-        "current": 160.4305,
-        "drop_pct": -8.2829,
+        "current": 159.6284,
+        "drop_pct": -8.7415,
         "peak_date": "2023-12",
         "baseline": 100.0,
         "peak_growth_pct": 74.919
       },
       "Yangzhou": {
         "peak": 175.9598,
-        "current": 141.3559,
-        "drop_pct": -19.6658,
+        "current": 141.6386,
+        "drop_pct": -19.5051,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 75.9598
       },
       "Wuxi": {
         "peak": 172.0527,
-        "current": 152.2137,
-        "drop_pct": -11.5308,
+        "current": 151.7571,
+        "drop_pct": -11.7962,
         "peak_date": "2022-03",
         "baseline": 100.0,
         "peak_growth_pct": 72.0527
       },
       "Kunming": {
         "peak": 167.0802,
-        "current": 131.0025,
-        "drop_pct": -21.5931,
+        "current": 130.7405,
+        "drop_pct": -21.7499,
         "peak_date": "2021-04",
         "baseline": 100.0,
         "peak_growth_pct": 67.0802
       },
       "Hangzhou": {
         "peak": 171.7435,
-        "current": 171.7435,
-        "drop_pct": 0.0,
+        "current": 171.5717,
+        "drop_pct": -0.1,
         "peak_date": "2026-10",
         "baseline": 100.0,
         "peak_growth_pct": 71.7435
       },
       "Guilin": {
         "peak": 141.1242,
-        "current": 113.8624,
-        "drop_pct": -19.3175,
+        "current": 113.6347,
+        "drop_pct": -19.4789,
         "peak_date": "2021-06",
         "baseline": 100.0,
         "peak_growth_pct": 41.1242
       },
       "Wuhan": {
         "peak": 198.803,
-        "current": 164.8739,
-        "drop_pct": -17.0667,
+        "current": 164.3793,
+        "drop_pct": -17.3155,
         "peak_date": "2021-08",
         "baseline": 100.0,
         "peak_growth_pct": 98.803
       },
       "Shenyang": {
         "peak": 165.0506,
-        "current": 146.906,
-        "drop_pct": -10.9933,
+        "current": 147.053,
+        "drop_pct": -10.9043,
         "peak_date": "2021-08",
         "baseline": 100.0,
         "peak_growth_pct": 65.0506
       },
       "Quanzhou": {
         "peak": 128.4867,
-        "current": 105.6132,
-        "drop_pct": -17.8022,
+        "current": 105.1908,
+        "drop_pct": -18.131,
         "peak_date": "2021-09",
         "baseline": 100.0,
         "peak_growth_pct": 28.4867
       },
       "Luzhou": {
         "peak": 128.8251,
-        "current": 92.584,
-        "drop_pct": -28.132,
+        "current": 92.1211,
+        "drop_pct": -28.4914,
         "peak_date": "2019-05",
         "baseline": 100.0,
         "peak_growth_pct": 28.8251
       },
       "Luoyang": {
         "peak": 163.7784,
-        "current": 129.2477,
-        "drop_pct": -21.0838,
+        "current": 128.86,
+        "drop_pct": -21.3205,
         "peak_date": "2021-10",
         "baseline": 100.0,
         "peak_growth_pct": 63.7784
       },
       "Jinan": {
         "peak": 163.8838,
-        "current": 145.292,
-        "drop_pct": -11.3445,
+        "current": 145.1467,
+        "drop_pct": -11.4331,
         "peak_date": "2023-07",
         "baseline": 100.0,
         "peak_growth_pct": 63.8838
       },
       "Jining": {
         "peak": 163.3947,
-        "current": 133.1612,
-        "drop_pct": -18.5034,
+        "current": 133.028,
+        "drop_pct": -18.5849,
         "peak_date": "2021-09",
         "baseline": 100.0,
         "peak_growth_pct": 63.3947
       },
       "Haikou": {
         "peak": 152.6625,
-        "current": 131.7317,
-        "drop_pct": -13.7105,
+        "current": 130.9413,
+        "drop_pct": -14.2283,
         "peak_date": "2023-09",
         "baseline": 100.0,
         "peak_growth_pct": 52.6625
       },
       "Shenzhen": {
         "peak": 249.4248,
-        "current": 212.6028,
-        "drop_pct": -14.7628,
+        "current": 213.2406,
+        "drop_pct": -14.5071,
         "peak_date": "2022-06",
         "baseline": 100.0,
         "peak_growth_pct": 149.4248
       },
       "Wenzhou": {
         "peak": 100.8021,
-        "current": 76.3708,
-        "drop_pct": -24.2369,
+        "current": 75.8362,
+        "drop_pct": -24.7672,
         "peak_date": "2011-07",
         "baseline": 100.0,
         "peak_growth_pct": 0.8021
       },
       "Zhanjiang": {
         "peak": 143.6263,
-        "current": 109.0259,
-        "drop_pct": -24.0905,
+        "current": 108.6988,
+        "drop_pct": -24.3183,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 43.6263
       },
       "Yantai": {
         "peak": 158.1075,
-        "current": 134.3913,
-        "drop_pct": -15.0001,
+        "current": 134.1225,
+        "drop_pct": -15.1701,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 58.1075
       },
       "Mudanjiang": {
         "peak": 128.4151,
-        "current": 103.6922,
-        "drop_pct": -19.2523,
+        "current": 103.5885,
+        "drop_pct": -19.3331,
         "peak_date": "2020-02",
         "baseline": 100.0,
         "peak_growth_pct": 28.4151
@@ -497,104 +497,104 @@
       },
       "Fuzhou": {
         "peak": 176.1518,
-        "current": 144.3859,
-        "drop_pct": -18.0332,
+        "current": 144.5303,
+        "drop_pct": -17.9513,
         "peak_date": "2022-02",
         "baseline": 100.0,
         "peak_growth_pct": 76.1518
       },
       "Qinhuangdao": {
         "peak": 156.7151,
-        "current": 116.4568,
-        "drop_pct": -25.6888,
+        "current": 116.1074,
+        "drop_pct": -25.9118,
         "peak_date": "2020-09",
         "baseline": 100.0,
         "peak_growth_pct": 56.7151
       },
       "Bengbu": {
         "peak": 136.7009,
-        "current": 115.3854,
-        "drop_pct": -15.5928,
+        "current": 115.1547,
+        "drop_pct": -15.7616,
         "peak_date": "2021-08",
         "baseline": 100.0,
         "peak_growth_pct": 36.7009
       },
       "Xiangyang": {
         "peak": 149.8948,
-        "current": 119.1169,
-        "drop_pct": -20.533,
+        "current": 118.8786,
+        "drop_pct": -20.6919,
         "peak_date": "2021-08",
         "baseline": 100.0,
         "peak_growth_pct": 49.8948
       },
       "Xining": {
         "peak": 171.4838,
-        "current": 138.8983,
-        "drop_pct": -19.0021,
+        "current": 138.4816,
+        "drop_pct": -19.2451,
         "peak_date": "2021-09",
         "baseline": 100.0,
         "peak_growth_pct": 71.4838
       },
       "Xi'an": {
         "peak": 229.6481,
-        "current": 205.0514,
-        "drop_pct": -10.7106,
+        "current": 204.4362,
+        "drop_pct": -10.9785,
         "peak_date": "2024-07",
         "baseline": 100.0,
         "peak_growth_pct": 129.6481
       },
       "Guiyang": {
         "peak": 166.4161,
-        "current": 141.7284,
-        "drop_pct": -14.8349,
+        "current": 141.3032,
+        "drop_pct": -15.0904,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 66.4161
       },
       "Ganzhou": {
         "peak": 142.4821,
-        "current": 120.4973,
-        "drop_pct": -15.4298,
+        "current": 120.0153,
+        "drop_pct": -15.7681,
         "peak_date": "2022-07",
         "baseline": 100.0,
         "peak_growth_pct": 42.4821
       },
       "Zunyi": {
         "peak": 139.0835,
-        "current": 121.8176,
-        "drop_pct": -12.4141,
+        "current": 121.3303,
+        "drop_pct": -12.7644,
         "peak_date": "2021-06",
         "baseline": 100.0,
         "peak_growth_pct": 39.0835
       },
       "Zhengzhou": {
         "peak": 176.5363,
-        "current": 142.2701,
-        "drop_pct": -19.4103,
+        "current": 141.9855,
+        "drop_pct": -19.5715,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 76.5363
       },
       "Chongqing": {
         "peak": 173.0365,
-        "current": 154.7746,
-        "drop_pct": -10.5538,
+        "current": 154.3103,
+        "drop_pct": -10.8221,
         "peak_date": "2023-09",
         "baseline": 100.0,
         "peak_growth_pct": 73.0365
       },
       "Jinhua": {
         "peak": 142.5134,
-        "current": 110.873,
-        "drop_pct": -22.2017,
+        "current": 110.7622,
+        "drop_pct": -22.2795,
         "peak_date": "2022-04",
         "baseline": 100.0,
         "peak_growth_pct": 42.5134
       },
       "Yinchuan": {
         "peak": 179.1822,
-        "current": 161.1096,
-        "drop_pct": -10.0862,
+        "current": 160.7874,
+        "drop_pct": -10.266,
         "peak_date": "2023-06",
         "baseline": 100.0,
         "peak_growth_pct": 79.1822
@@ -609,32 +609,32 @@
       },
       "Changchun": {
         "peak": 152.2724,
-        "current": 131.9103,
-        "drop_pct": -13.3721,
+        "current": 132.0422,
+        "drop_pct": -13.2855,
         "peak_date": "2021-10",
         "baseline": 100.0,
         "peak_growth_pct": 52.2724
       },
       "Changsha": {
         "peak": 192.9467,
-        "current": 173.2962,
-        "drop_pct": -10.1844,
+        "current": 173.4695,
+        "drop_pct": -10.0946,
         "peak_date": "2023-10",
         "baseline": 100.0,
         "peak_growth_pct": 92.9467
       },
       "Qingdao": {
         "peak": 150.5918,
-        "current": 135.2609,
-        "drop_pct": -10.1804,
+        "current": 135.1257,
+        "drop_pct": -10.2702,
         "peak_date": "2023-06",
         "baseline": 100.0,
         "peak_growth_pct": 50.5918
       },
       "Shaoguan": {
         "peak": 127.1344,
-        "current": 103.1691,
-        "drop_pct": -18.8504,
+        "current": 102.7564,
+        "drop_pct": -19.175,
         "peak_date": "2021-06",
         "baseline": 100.0,
         "peak_growth_pct": 27.1344
@@ -643,160 +643,160 @@
     "existing_home_price_index": {
       "Sanya": {
         "peak": 119.5451,
-        "current": 96.9163,
-        "drop_pct": -18.929,
+        "current": 96.5287,
+        "drop_pct": -19.2533,
         "peak_date": "2021-10",
         "baseline": 100.0,
         "peak_growth_pct": 19.5451
       },
       "Shanghai": {
         "peak": 200.0492,
-        "current": 177.9515,
-        "drop_pct": -11.0461,
+        "current": 178.4854,
+        "drop_pct": -10.7792,
         "peak_date": "2023-03",
         "baseline": 100.0,
         "peak_growth_pct": 100.0492
       },
       "Dandong": {
         "peak": 119.6869,
-        "current": 87.2331,
-        "drop_pct": -27.1156,
+        "current": 87.0587,
+        "drop_pct": -27.2613,
         "peak_date": "2021-09",
         "baseline": 100.0,
         "peak_growth_pct": 19.6869
       },
       "Urumqi": {
         "peak": 141.9673,
-        "current": 113.9839,
-        "drop_pct": -19.7112,
+        "current": 113.6419,
+        "drop_pct": -19.952,
         "peak_date": "2021-04",
         "baseline": 100.0,
         "peak_growth_pct": 41.9673
       },
       "Jiujiang": {
         "peak": 136.7807,
-        "current": 100.7994,
-        "drop_pct": -26.3058,
+        "current": 100.5978,
+        "drop_pct": -26.4532,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 36.7807
       },
       "Lanzhou": {
         "peak": 119.0737,
-        "current": 87.9372,
-        "drop_pct": -26.1489,
+        "current": 87.4096,
+        "drop_pct": -26.592,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 19.0737
       },
       "Baotou": {
         "peak": 113.2536,
-        "current": 79.3001,
-        "drop_pct": -29.9801,
+        "current": 78.8243,
+        "drop_pct": -30.4002,
         "peak_date": "2021-06",
         "baseline": 100.0,
         "peak_growth_pct": 13.2536
       },
       "Beijing": {
         "peak": 224.0122,
-        "current": 189.8636,
-        "drop_pct": -15.2441,
+        "current": 189.1042,
+        "drop_pct": -15.5831,
         "peak_date": "2023-04",
         "baseline": 100.0,
         "peak_growth_pct": 124.0122
       },
       "Beihai": {
         "peak": 127.7439,
-        "current": 88.2094,
-        "drop_pct": -30.9483,
+        "current": 87.7684,
+        "drop_pct": -31.2935,
         "peak_date": "2019-08",
         "baseline": 100.0,
         "peak_growth_pct": 27.7439
       },
       "Nanjing": {
         "peak": 170.4904,
-        "current": 129.0683,
-        "drop_pct": -24.2959,
+        "current": 128.8102,
+        "drop_pct": -24.4473,
         "peak_date": "2021-09",
         "baseline": 100.0,
         "peak_growth_pct": 70.4904
       },
       "Nanchong": {
         "peak": 122.7051,
-        "current": 93.0948,
-        "drop_pct": -24.1313,
+        "current": 93.0017,
+        "drop_pct": -24.2072,
         "peak_date": "2019-09",
         "baseline": 100.0,
         "peak_growth_pct": 22.7051
       },
       "Nanning": {
         "peak": 146.151,
-        "current": 103.4824,
-        "drop_pct": -29.1949,
+        "current": 103.0685,
+        "drop_pct": -29.4781,
         "peak_date": "2021-02",
         "baseline": 100.0,
         "peak_growth_pct": 46.151
       },
       "Nanchang": {
         "peak": 134.9007,
-        "current": 99.8874,
-        "drop_pct": -25.9549,
+        "current": 99.3879,
+        "drop_pct": -26.3251,
         "peak_date": "2019-05",
         "baseline": 100.0,
         "peak_growth_pct": 34.9007
       },
       "Xiamen": {
         "peak": 171.2479,
-        "current": 123.9939,
-        "drop_pct": -27.5939,
+        "current": 123.7459,
+        "drop_pct": -27.7387,
         "peak_date": "2022-06",
         "baseline": 100.0,
         "peak_growth_pct": 71.2479
       },
       "Hefei": {
         "peak": 181.3167,
-        "current": 143.3414,
-        "drop_pct": -20.9442,
+        "current": 143.4847,
+        "drop_pct": -20.8651,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 81.3167
       },
       "Jilin": {
         "peak": 120.8935,
-        "current": 87.1634,
-        "drop_pct": -27.9007,
+        "current": 86.9019,
+        "drop_pct": -28.117,
         "peak_date": "2020-03",
         "baseline": 100.0,
         "peak_growth_pct": 20.8935
       },
       "Hohhot": {
         "peak": 134.76,
-        "current": 95.0275,
-        "drop_pct": -29.4839,
+        "current": 94.8374,
+        "drop_pct": -29.6249,
         "peak_date": "2019-10",
         "baseline": 100.0,
         "peak_growth_pct": 34.76
       },
       "Harbin": {
         "peak": 134.4066,
-        "current": 92.5146,
-        "drop_pct": -31.1681,
+        "current": 92.237,
+        "drop_pct": -31.3746,
         "peak_date": "2020-04",
         "baseline": 100.0,
         "peak_growth_pct": 34.4066
       },
       "Tangshan": {
         "peak": 144.983,
-        "current": 96.3418,
-        "drop_pct": -33.5496,
+        "current": 95.7637,
+        "drop_pct": -33.9483,
         "peak_date": "2021-03",
         "baseline": 100.0,
         "peak_growth_pct": 44.983
       },
       "Dali": {
         "peak": 125.059,
-        "current": 91.8049,
-        "drop_pct": -26.5908,
+        "current": 91.5294,
+        "drop_pct": -26.811,
         "peak_date": "2021-05",
         "baseline": 100.0,
         "peak_growth_pct": 25.059
@@ -811,104 +811,104 @@
       },
       "Tianjin": {
         "peak": 143.5676,
-        "current": 107.5276,
-        "drop_pct": -25.1032,
+        "current": 107.3125,
+        "drop_pct": -25.253,
         "peak_date": "2019-05",
         "baseline": 100.0,
         "peak_growth_pct": 43.5676
       },
       "Taiyuan": {
         "peak": 143.5178,
-        "current": 106.7293,
-        "drop_pct": -25.6334,
+        "current": 106.4091,
+        "drop_pct": -25.8565,
         "peak_date": "2019-09",
         "baseline": 100.0,
         "peak_growth_pct": 43.5178
       },
       "Ningbo": {
         "peak": 139.7254,
-        "current": 109.8943,
-        "drop_pct": -21.3498,
+        "current": 109.5646,
+        "drop_pct": -21.5858,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 39.7254
       },
       "Anqing": {
         "peak": 114.1409,
-        "current": 76.2588,
-        "drop_pct": -33.1889,
+        "current": 76.1063,
+        "drop_pct": -33.3225,
         "peak_date": "2018-11",
         "baseline": 100.0,
         "peak_growth_pct": 14.1409
       },
       "Yichang": {
         "peak": 125.9425,
-        "current": 88.9176,
-        "drop_pct": -29.3983,
+        "current": 88.3841,
+        "drop_pct": -29.8219,
         "peak_date": "2019-03",
         "baseline": 100.0,
         "peak_growth_pct": 25.9425
       },
       "Yueyang": {
         "peak": 117.451,
-        "current": 87.5339,
-        "drop_pct": -25.472,
+        "current": 87.2713,
+        "drop_pct": -25.6956,
         "peak_date": "2019-07",
         "baseline": 100.0,
         "peak_growth_pct": 17.451
       },
       "Changde": {
         "peak": 123.0104,
-        "current": 83.8272,
-        "drop_pct": -31.8536,
+        "current": 83.6595,
+        "drop_pct": -31.9899,
         "peak_date": "2019-03",
         "baseline": 100.0,
         "peak_growth_pct": 23.0104
       },
       "Pingdingshan": {
         "peak": 134.7437,
-        "current": 102.7792,
-        "drop_pct": -23.7225,
+        "current": 102.4708,
+        "drop_pct": -23.9513,
         "peak_date": "2021-05",
         "baseline": 100.0,
         "peak_growth_pct": 34.7437
       },
       "Guangzhou": {
         "peak": 207.9145,
-        "current": 158.4845,
-        "drop_pct": -23.7742,
+        "current": 158.1675,
+        "drop_pct": -23.9267,
         "peak_date": "2022-07",
         "baseline": 100.0,
         "peak_growth_pct": 107.9145
       },
       "Xuzhou": {
         "peak": 138.7819,
-        "current": 101.8105,
-        "drop_pct": -26.64,
+        "current": 101.9123,
+        "drop_pct": -26.5666,
         "peak_date": "2021-06",
         "baseline": 100.0,
         "peak_growth_pct": 38.7819
       },
       "Huizhou": {
         "peak": 147.2787,
-        "current": 109.8446,
-        "drop_pct": -25.4172,
+        "current": 109.5151,
+        "drop_pct": -25.6409,
         "peak_date": "2021-06",
         "baseline": 100.0,
         "peak_growth_pct": 47.2787
       },
       "Chengdu": {
         "peak": 149.0482,
-        "current": 126.1554,
-        "drop_pct": -15.3593,
+        "current": 125.6508,
+        "drop_pct": -15.6979,
         "peak_date": "2023-06",
         "baseline": 100.0,
         "peak_growth_pct": 49.0482
       },
       "Yangzhou": {
         "peak": 137.4642,
-        "current": 99.6697,
-        "drop_pct": -27.4941,
+        "current": 99.1714,
+        "drop_pct": -27.8566,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 37.4642
@@ -923,72 +923,72 @@
       },
       "Kunming": {
         "peak": 149.4113,
-        "current": 118.5977,
-        "drop_pct": -20.6233,
+        "current": 118.242,
+        "drop_pct": -20.8614,
         "peak_date": "2023-05",
         "baseline": 100.0,
         "peak_growth_pct": 49.4113
       },
       "Hangzhou": {
         "peak": 153.1562,
-        "current": 130.6559,
-        "drop_pct": -14.6911,
+        "current": 130.1333,
+        "drop_pct": -15.0323,
         "peak_date": "2022-06",
         "baseline": 100.0,
         "peak_growth_pct": 53.1562
       },
       "Guilin": {
         "peak": 111.481,
-        "current": 85.1078,
-        "drop_pct": -23.6572,
+        "current": 84.8525,
+        "drop_pct": -23.8862,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 11.481
       },
       "Wuhan": {
         "peak": 159.2236,
-        "current": 111.1082,
-        "drop_pct": -30.2187,
+        "current": 110.9971,
+        "drop_pct": -30.2885,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 59.2236
       },
       "Shenyang": {
         "peak": 150.2277,
-        "current": 117.37,
-        "drop_pct": -21.8719,
+        "current": 117.0179,
+        "drop_pct": -22.1063,
         "peak_date": "2021-08",
         "baseline": 100.0,
         "peak_growth_pct": 50.2277
       },
       "Quanzhou": {
         "peak": 121.0804,
-        "current": 85.4602,
-        "drop_pct": -29.4186,
+        "current": 85.0329,
+        "drop_pct": -29.7715,
         "peak_date": "2021-08",
         "baseline": 100.0,
         "peak_growth_pct": 21.0804
       },
       "Luzhou": {
         "peak": 125.1952,
-        "current": 91.4241,
-        "drop_pct": -26.9748,
+        "current": 91.2413,
+        "drop_pct": -27.1208,
         "peak_date": "2018-12",
         "baseline": 100.0,
         "peak_growth_pct": 25.1952
       },
       "Luoyang": {
         "peak": 142.304,
-        "current": 103.0159,
-        "drop_pct": -27.6086,
+        "current": 102.3978,
+        "drop_pct": -28.0429,
         "peak_date": "2021-09",
         "baseline": 100.0,
         "peak_growth_pct": 42.304
       },
       "Jinan": {
         "peak": 133.4401,
-        "current": 98.7305,
-        "drop_pct": -26.0114,
+        "current": 98.6318,
+        "drop_pct": -26.0854,
         "peak_date": "2019-03",
         "baseline": 100.0,
         "peak_growth_pct": 33.4401
@@ -1003,200 +1003,200 @@
       },
       "Haikou": {
         "peak": 111.9313,
-        "current": 85.2665,
-        "drop_pct": -23.8224,
+        "current": 84.6697,
+        "drop_pct": -24.3557,
         "peak_date": "2022-06",
         "baseline": 100.0,
         "peak_growth_pct": 11.9313
       },
       "Shenzhen": {
         "peak": 278.8792,
-        "current": 223.7112,
-        "drop_pct": -19.782,
+        "current": 223.0401,
+        "drop_pct": -20.0227,
         "peak_date": "2021-03",
         "baseline": 100.0,
         "peak_growth_pct": 178.8792
       },
       "Wenzhou": {
         "peak": 103.0189,
-        "current": 63.9789,
-        "drop_pct": -37.896,
+        "current": 63.723,
+        "drop_pct": -38.1444,
         "peak_date": "2011-02",
         "baseline": 100.0,
         "peak_growth_pct": 3.0189
       },
       "Zhanjiang": {
         "peak": 114.4511,
-        "current": 81.2713,
-        "drop_pct": -28.9904,
+        "current": 80.7837,
+        "drop_pct": -29.4164,
         "peak_date": "2018-11",
         "baseline": 100.0,
         "peak_growth_pct": 14.4511
       },
       "Yantai": {
         "peak": 122.9878,
-        "current": 92.2773,
-        "drop_pct": -24.9704,
+        "current": 92.0927,
+        "drop_pct": -25.1205,
         "peak_date": "2021-08",
         "baseline": 100.0,
         "peak_growth_pct": 22.9878
       },
       "Mudanjiang": {
         "peak": 104.6453,
-        "current": 57.8695,
-        "drop_pct": -44.6994,
+        "current": 57.9273,
+        "drop_pct": -44.6441,
         "peak_date": "2011-04",
         "baseline": 100.0,
         "peak_growth_pct": 4.6453
       },
       "Shijiazhuang": {
         "peak": 125.7939,
-        "current": 93.1065,
-        "drop_pct": -25.9849,
+        "current": 92.734,
+        "drop_pct": -26.281,
         "peak_date": "2019-06",
         "baseline": 100.0,
         "peak_growth_pct": 25.7939
       },
       "Fuzhou": {
         "peak": 139.666,
-        "current": 104.5889,
-        "drop_pct": -25.115,
+        "current": 104.2751,
+        "drop_pct": -25.3397,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 39.666
       },
       "Qinhuangdao": {
         "peak": 126.729,
-        "current": 87.0627,
-        "drop_pct": -31.3001,
+        "current": 86.8015,
+        "drop_pct": -31.5062,
         "peak_date": "2020-11",
         "baseline": 100.0,
         "peak_growth_pct": 26.729
       },
       "Bengbu": {
         "peak": 131.3875,
-        "current": 103.4887,
-        "drop_pct": -21.234,
+        "current": 103.3852,
+        "drop_pct": -21.3128,
         "peak_date": "2021-08",
         "baseline": 100.0,
         "peak_growth_pct": 31.3875
       },
       "Xiangyang": {
         "peak": 129.2151,
-        "current": 89.1266,
-        "drop_pct": -31.0247,
+        "current": 88.681,
+        "drop_pct": -31.3695,
         "peak_date": "2019-10",
         "baseline": 100.0,
         "peak_growth_pct": 29.2151
       },
       "Xining": {
         "peak": 147.8216,
-        "current": 121.6747,
-        "drop_pct": -17.6882,
+        "current": 121.4313,
+        "drop_pct": -17.8528,
         "peak_date": "2021-09",
         "baseline": 100.0,
         "peak_growth_pct": 47.8216
       },
       "Xi'an": {
         "peak": 125.2157,
-        "current": 99.087,
-        "drop_pct": -20.8669,
+        "current": 98.6907,
+        "drop_pct": -21.1835,
         "peak_date": "2021-09",
         "baseline": 100.0,
         "peak_growth_pct": 25.2157
       },
       "Guiyang": {
         "peak": 138.7074,
-        "current": 100.4244,
-        "drop_pct": -27.5998,
+        "current": 100.0227,
+        "drop_pct": -27.8894,
         "peak_date": "2019-05",
         "baseline": 100.0,
         "peak_growth_pct": 38.7074
       },
       "Ganzhou": {
         "peak": 127.7566,
-        "current": 106.4284,
-        "drop_pct": -16.6944,
+        "current": 105.8963,
+        "drop_pct": -17.1109,
         "peak_date": "2022-06",
         "baseline": 100.0,
         "peak_growth_pct": 27.7566
       },
       "Zunyi": {
         "peak": 121.7364,
-        "current": 91.1886,
-        "drop_pct": -25.0934,
+        "current": 90.9151,
+        "drop_pct": -25.3181,
         "peak_date": "2019-03",
         "baseline": 100.0,
         "peak_growth_pct": 21.7364
       },
       "Zhengzhou": {
         "peak": 144.8935,
-        "current": 97.255,
-        "drop_pct": -32.8783,
+        "current": 97.1577,
+        "drop_pct": -32.9454,
         "peak_date": "2017-06",
         "baseline": 100.0,
         "peak_growth_pct": 44.8935
       },
       "Chongqing": {
         "peak": 133.7933,
-        "current": 107.4795,
-        "drop_pct": -19.6675,
+        "current": 107.2645,
+        "drop_pct": -19.8282,
         "peak_date": "2021-09",
         "baseline": 100.0,
         "peak_growth_pct": 33.7933
       },
       "Jinhua": {
         "peak": 122.368,
-        "current": 86.535,
-        "drop_pct": -29.283,
+        "current": 86.362,
+        "drop_pct": -29.4244,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 22.368
       },
       "Yinchuan": {
         "peak": 136.088,
-        "current": 107.5134,
-        "drop_pct": -20.9972,
+        "current": 106.9759,
+        "drop_pct": -21.3922,
         "peak_date": "2021-07",
         "baseline": 100.0,
         "peak_growth_pct": 36.088
       },
       "Jinzhou": {
         "peak": 102.2119,
-        "current": 70.3054,
-        "drop_pct": -31.216,
+        "current": 70.1648,
+        "drop_pct": -31.3536,
         "peak_date": "2014-04",
         "baseline": 100.0,
         "peak_growth_pct": 2.2119
       },
       "Changchun": {
         "peak": 129.4959,
-        "current": 95.8363,
-        "drop_pct": -25.9928,
+        "current": 95.7405,
+        "drop_pct": -26.0668,
         "peak_date": "2020-06",
         "baseline": 100.0,
         "peak_growth_pct": 29.4959
       },
       "Changsha": {
         "peak": 150.1233,
-        "current": 118.0981,
-        "drop_pct": -21.3326,
+        "current": 117.8619,
+        "drop_pct": -21.4899,
         "peak_date": "2023-06",
         "baseline": 100.0,
         "peak_growth_pct": 50.1233
       },
       "Qingdao": {
         "peak": 128.6625,
-        "current": 92.4724,
-        "drop_pct": -28.128,
+        "current": 92.2874,
+        "drop_pct": -28.2717,
         "peak_date": "2018-11",
         "baseline": 100.0,
         "peak_growth_pct": 28.6625
       },
       "Shaoguan": {
         "peak": 121.939,
-        "current": 91.8764,
-        "drop_pct": -24.6538,
+        "current": 91.5089,
+        "drop_pct": -24.9552,
         "peak_date": "2019-08",
         "baseline": 100.0,
         "peak_growth_pct": 21.939
