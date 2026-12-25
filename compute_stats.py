@@ -48,9 +48,18 @@ def compute_city_stats(df, col):
     out = {}
     for city in df['city'].unique():
         city_data = df[df['city'] == city].sort_values(['year', 'month'])
+        months = list(zip(city_data['year'], city_data['month']))
+        expected = [(2011 + i // 12, i % 12 + 1) for i in range(len(months))]
+        if months != expected:
+            raise ValueError(f"{city}: expected consecutive months from 2011-01")
+        values = pd.to_numeric(city_data[col], errors='coerce')
+        if values.isna().any() or not np.isfinite(values).all() or (values <= 0).any():
+            raise ValueError(f"{city}: invalid or missing {col}")
+        city_data = city_data.assign(**{col: values})
+
         cum = BASELINE
-        cum_list = []
-        dates = []
+        cum_list = [BASELINE]
+        dates = [(2010, 12)]
         for _, row in city_data.iterrows():
             v = row[col]
             if pd.notna(v):

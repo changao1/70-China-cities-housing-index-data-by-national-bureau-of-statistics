@@ -80,11 +80,13 @@ def parse_table_1_2(table):
         city1 = clean_city_name(get_cell_text(cells[city1_idx]))
         val1 = parse_float(get_cell_text(cells[val1_idx]))
         if city1 and city1 != '城市':
+            if city1 in result: raise ValueError(f"duplicate city: {city1}")
             result[city1] = val1
         # Right city
         city2 = clean_city_name(get_cell_text(cells[city2_idx]))
         val2 = parse_float(get_cell_text(cells[val2_idx]))
         if city2 and city2 != '城市':
+            if city2 in result: raise ValueError(f"duplicate city: {city2}")
             result[city2] = val2
     return result
 
@@ -113,6 +115,7 @@ def parse_table_3_4_half(table):
         small = parse_float(get_cell_text(cells[small_idx]))
         medium = parse_float(get_cell_text(cells[med_idx]))
         large = parse_float(get_cell_text(cells[large_idx]))
+        if city in result: raise ValueError(f"duplicate city: {city}")
         result[city] = (small, medium, large)
     return result
 
@@ -136,8 +139,7 @@ def parse_html_file(filepath):
     # But some files may have different counts; let's identify by preceding text.
     # Safer approach: use the first 6 tables only from the first content block.
     if len(tables) < 6:
-        print(f"WARNING: {filepath} has only {len(tables)} tables, expected >= 6")
-        return []
+        raise ValueError(f"{filepath} has only {len(tables)} tables, expected at least 6")
 
     # Take first 6 tables (the first content div)
     t1 = tables[0]  # new home price index
@@ -157,6 +159,17 @@ def parse_html_file(filepath):
     # Merge size tables
     new_size = {**new_size_a, **new_size_b}
     existing_size = {**existing_size_a, **existing_size_b}
+    if set(new_size_a) & set(new_size_b) or set(existing_size_a) & set(existing_size_b):
+        raise ValueError(f"{basename}: duplicate city across size table halves")
+    expected_cities = set(CITY_CN_TO_EN)
+    for label, data in [('new price', new_price), ('existing price', existing_price), ('new size', new_size), ('existing size', existing_size)]:
+        missing = expected_cities - set(data)
+        extra = set(data) - expected_cities
+        if missing or extra:
+            raise ValueError(f"{basename}: {label} cities differ; missing={sorted(missing)}, extra={sorted(extra)}")
+    for label, data in [('new price', new_price), ('existing price', existing_price)]:
+        if any(not isinstance(v, (int, float)) or not (0 < v < float('inf')) for v in data.values()):
+            raise ValueError(f"{basename}: invalid or missing {label} index")
 
     # Collect all cities
     all_cities = set(new_price) | set(existing_price) | set(new_size) | set(existing_size)
